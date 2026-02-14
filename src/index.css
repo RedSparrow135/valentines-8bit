@@ -1,0 +1,27 @@
+/* RESET + PIXEL */
+* {
+  box-sizing: border-box;
+  image-rendering: pixelated;
+}
+
+:root {
+  --black: #0b0b0f;
+  --lilac: #b48cf2;
+  --pink: #ff7eb6;
+  --turquoise: #2de2e6;
+  --white: #f8f8f8;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #0b0b0f, #1a1025);
+  font-family: 'Press Start 2P', monospace;
+  color: var(--white);
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

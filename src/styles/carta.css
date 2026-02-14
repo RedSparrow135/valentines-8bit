@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  background: linear-gradient(#f8b7d8, #e6b4f7);
+  font-family: "Press Start 2P", monospace;
+}
+
+.pantalla {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carta-wrapper {
+  position: relative;
+  transition: opacity 1.2s ease;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+.hint {
+  text-align: center;
+  margin-bottom: 12px;
+  animation: blink 1.3s infinite;
+  color: #000;
+}
+
+.card-area {
+  cursor: pointer;
+}
+
+.card-img {
+  width: 420px;
+}
+
+.broche {
+  position: absolute;
+  width: 80px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ===== PERGAMINO ===== */
+
+.pergamino-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pergamino-bg {
+  width: 680px; /* 🔥 MÁS GRANDE */
+}
+
+.contenido-pergamino {
+  position: absolute;
+  width: 320px;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.texto {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  text-align: center;
+  color: #000;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* ===== BOTONES ===== */
+
+.zona-botones {
+  position: relative;
+
+  width: 100%;
+  height: 160px;
+  
+}
+
+.btn {
+  padding: 12px 22px;
+  border: 4px solid #000;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s ease;
+}
+
+.si {
+  background: #f5a3c7;
+  position: absolute;
+  left: 50%;
+  top: 8px;
+  transform: translateX(-50%);
+}
+
+.no {
+  background: mediumorchid;
+  color: white;
+  position: absolute;
+  left: 20%;
+  top: 45px;
+}
+
+/* ===== ANIMACIONES ===== */
+
+@keyframes blink {
+  50% {
+    opacity: 0.4;
+  }
+}
